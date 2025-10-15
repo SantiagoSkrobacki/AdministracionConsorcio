@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|c:\\users\\santiagoskrobacki\\desktop\\administracion consorcio primer parcial\\gui\\agregarpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|solutionrelative:gui\\agregarpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|c:\\users\\santiagoskrobacki\\desktop\\administracion consorcio primer parcial\\gui\\agregarpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|solutionrelative:gui\\agregarpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34942407-00E6-4092-92F4-08A235924C6A}|DAL\\DAL.csproj|c:\\users\\santiagoskrobacki\\desktop\\administracion consorcio primer parcial\\dal\\mp_lote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34942407-00E6-4092-92F4-08A235924C6A}|DAL\\DAL.csproj|solutionrelative:dal\\mp_lote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|c:\\users\\santiagoskrobacki\\desktop\\administracion consorcio primer parcial\\gui\\agregarlote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|solutionrelative:gui\\agregarlote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|c:\\users\\santiagoskrobacki\\desktop\\administracion consorcio primer parcial\\gui\\agregarlote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B19BDC85-855F-450F-83CC-66F147E0EEBC}|GUI\\GUI.csproj|solutionrelative:gui\\agregarlote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5598DF3B-080F-4A27-9D04-0E56CFB5F3BF}|BE\\BE.csproj|c:\\users\\santiagoskrobacki\\desktop\\administracion consorcio primer parcial\\be\\lote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5598DF3B-080F-4A27-9D04-0E56CFB5F3BF}|BE\\BE.csproj|solutionrelative:be\\lote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5598DF3B-080F-4A27-9D04-0E56CFB5F3BF}|BE\\BE.csproj|c:\\users\\santiagoskrobacki\\desktop\\administracion consorcio primer parcial\\be\\ubicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5598DF3B-080F-4A27-9D04-0E56CFB5F3BF}|BE\\BE.csproj|solutionrelative:be\\ubicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgregarPago.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarPago.cs",
+              "RelativeDocumentMoniker": "GUI\\AgregarPago.cs",
+              "ToolTip": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarPago.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GUI\\AgregarPago.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:19:14.39Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "mp_lote.cs",
+              "DocumentMoniker": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\DAL\\mp_lote.cs",
+              "RelativeDocumentMoniker": "DAL\\mp_lote.cs",
+              "ToolTip": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\DAL\\mp_lote.cs",
+              "RelativeToolTip": "DAL\\mp_lote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:15:42.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AgregarLote.cs",
+              "DocumentMoniker": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarLote.cs",
+              "RelativeDocumentMoniker": "GUI\\AgregarLote.cs",
+              "ToolTip": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarLote.cs",
+              "RelativeToolTip": "GUI\\AgregarLote.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADgvxwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:15:22.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AgregarLote.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarLote.cs",
+              "RelativeDocumentMoniker": "GUI\\AgregarLote.cs",
+              "ToolTip": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarLote.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GUI\\AgregarLote.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:15:20.335Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Lote.cs",
+              "DocumentMoniker": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\BE\\Lote.cs",
+              "RelativeDocumentMoniker": "BE\\Lote.cs",
+              "ToolTip": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\BE\\Lote.cs",
+              "RelativeToolTip": "BE\\Lote.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:12:21.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ubicacion.cs",
+              "DocumentMoniker": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\BE\\Ubicacion.cs",
+              "RelativeDocumentMoniker": "BE\\Ubicacion.cs",
+              "ToolTip": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\BE\\Ubicacion.cs",
+              "RelativeToolTip": "BE\\Ubicacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:07:17.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgregarPago.cs",
+              "DocumentMoniker": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarPago.cs",
+              "RelativeDocumentMoniker": "GUI\\AgregarPago.cs",
+              "ToolTip": "C:\\Users\\SantiagoSkrobacki\\Desktop\\Administracion Consorcio Primer parcial\\GUI\\AgregarPago.cs",
+              "RelativeToolTip": "GUI\\AgregarPago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAWwCAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:08:38.367Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
