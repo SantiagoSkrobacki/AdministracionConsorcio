@@ -24,9 +24,18 @@ namespace GUI
         }
 
         private void AgregarBTN_Click(object sender, EventArgs e)
-        {
-            BE.Lote lote = new BE.Lote(Convert.ToInt32(bllote.ObtenerNuevoID()),nombrePropietarioBOX.Text,Convert.ToInt32(medidaFrenteBOX.Text),Convert.ToInt32(medidaFondoBOX.Text));
-            bllote.Agregar(lote);
+        {        
+            try
+            {
+                BE.Lote lote = new BE.Lote(Convert.ToInt32(bllote.ObtenerNuevoID()), nombrePropietarioBOX.Text, Convert.ToInt32(medidaFrenteBOX.Text), Convert.ToInt32(medidaFondoBOX.Text));
+                bllote.Agregar(lote);
+                MessageBox.Show("lote agregado");
+            }
+            catch (Exception ex)
+            {
+
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }

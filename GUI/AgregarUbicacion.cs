@@ -20,10 +20,17 @@ namespace GUI
         BLL.Ubicacion bllUbicacion = new BLL.Ubicacion();
         private void AgregarUbicacionBOX_Click(object sender, EventArgs e)
         {
-            BE.Ubicacion ubicacion = new BE.Ubicacion();
-            ubicacion.ID = idUbicacionBOX.Text;
-            ubicacion.Descripcion = descripcionBOX.Text;
-            int fa = bllUbicacion.Agregar(ubicacion);
+            try
+            {
+                BE.Ubicacion ubicacion = new BE.Ubicacion();
+                ubicacion.ID = idUbicacionBOX.Text;
+                ubicacion.Descripcion = descripcionBOX.Text;
+                int fa = bllUbicacion.Agregar(ubicacion);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Ubicacion agregada");
+            }
         }
     }
 }

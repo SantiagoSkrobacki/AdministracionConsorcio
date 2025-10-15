@@ -22,16 +22,24 @@ namespace GUI
         BLL.Ubicacion bllUbicacion = new BLL.Ubicacion();
         private void agregarPagoBTN_Click(object sender, EventArgs e)
         {
-            BE.Ubicacion ubicacion = new BE.Ubicacion();
-            BE.Lote lote = new BE.Lote();
-            BE.Pago pago = new BE.Pago();
-            ubicacion.ID = ubicacionBOX.Text;
-            lote.NumeroLote = Convert.ToInt32(nroLoteBOX.Text);
-            lote.TotalMetrosCuadrados = bllLote.ObtenerM2(lote.NumeroLote);
-            pago.Ubicacion = ubicacion;
-            pago.Lote = lote;
-            pago.NroPago = Convert.ToInt32(bllPago.ObtenerNuevoID());
-            bllPago.Agregar(pago);
+            try
+            {
+                BE.Ubicacion ubicacion = new BE.Ubicacion();
+                BE.Lote lote = new BE.Lote();
+                BE.Pago pago = new BE.Pago();
+                ubicacion.ID = ubicacionBOX.Text;
+                lote.NumeroLote = Convert.ToInt32(nroLoteBOX.Text);
+                lote.TotalMetrosCuadrados = bllLote.ObtenerM2(lote.NumeroLote);
+                pago.Ubicacion = ubicacion;
+                pago.Lote = lote;
+                pago.NroPago = Convert.ToInt32(bllPago.ObtenerNuevoID());
+                bllPago.Agregar(pago);
+                MessageBox.Show("Pago agregado");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }
